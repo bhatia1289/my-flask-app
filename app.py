@@ -27,6 +27,12 @@ def get_cleaned_data(form_data):
 def home():
     return render_template("predict.html")
 
+@app.route('/hello', methods=['GET'])
+def hello():
+    return "hello world"
+
+
+
 @app.route('/predict', methods =['POST'])
 def get_prediction():
     #get data from user
